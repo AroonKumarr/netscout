@@ -1,0 +1,17 @@
+[package]
+name        = "netscout_rust"
+version     = "1.0.0"
+edition     = "2021"
+description = "Performance-critical utilities for NetScout (port range iterator + stats)"
+authors     = ["Aroon Kumar"]
+
+[[bin]]
+name = "port_stats"
+path = "src/main.rs"
+
+[lib]
+name      = "netscout_rust"
+crate-type = ["staticlib"]
+
+[dependencies]
+# Zero external runtime deps – pure Rust stdlib only

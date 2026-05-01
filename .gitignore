@@ -1,0 +1,9 @@
+.DS_Store
+
+# Build outputs
+netscout
+netscout_tests
+logs/*.log
+
+# Rust build artifacts
+rust_module/target/
